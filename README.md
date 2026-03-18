@@ -11,6 +11,7 @@ Mini NumPy is a lightweight Python library that mimics some of the core function
 - Usage
 - Project Structure
 - How It Works
+- Streamlit Interactive Playground
 - Error Handling
 - Conclusion
 
@@ -84,6 +85,27 @@ This makes it a great educational tool to understand how array-based computation
    - Element-wise operations are implemented in the ndarray class. Both arrays and scalars are supported, and shape mismatches trigger exceptions.
 4. Statistics:
    - Functions such as mean, variance, and standard deviation operate on the flat internal data of the ndarray to provide quick calculations.
+
+---
+
+## Streamlit Interactive Playground
+
+Mini NumPy includes an interactive Streamlit app that allows you to experiment with array creation, operations, and statistics in a user-friendly web interface.
+
+### Running the Playground
+
+1. Install Streamlit: `pip install streamlit`
+2. Run the app: `streamlit run app.py`
+3. Open your browser to the provided URL (usually `http://localhost:8501`)
+
+### Features of the Playground
+
+- **Array Creation**: Create arrays from lists, zeros, ones, or identity matrices using an intuitive interface
+- **Interactive Operations**: Perform element-wise arithmetic operations on arrays
+- **Statistics Calculation**: Compute mean, variance, and standard deviation
+- **Real-time Feedback**: See results immediately with proper error handling
+
+This playground is perfect for learning and testing Mini NumPy functionality without writing code.
 
 ---
 
